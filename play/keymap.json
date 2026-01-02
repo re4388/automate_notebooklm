@@ -1,0 +1,59 @@
+[
+  {
+    "context": "Editor",
+    "bindings": {
+      "alt-f": "editor::QuickFix",
+      "alt-4": "editor::GoToBracket",
+      "ctrl-shift-i": "editor::Autocomplete",
+      "alt-p": "editor::SignatureHelp",
+      "cmd-alt-up": "editor::CopyLineUp",
+      "ctrl-alt-down": "editor::CopyLineDown",
+      "alt-d": "editor::GoToDefinition",
+      "alt-r": "editor::FindAllReferences",
+      "ctrl-shift-[": "editor::Rename",
+      "alt-z": "editor::ToggleFold",
+      "ctrl-shift-j": "editor::JoinLines",
+      "ctrl-shift-u alt": "editor::Format",
+      "shift-up": "editor::ExpandSelection",
+      "cmd-down": "editor::ShrinkSelection"
+    }
+  },
+  {
+    "context": "Pane",
+    "bindings": {
+      "alt-q": "pane::GoBack",
+      "alt-a": "pane::GoForward"
+    }
+  },
+  {
+    "context": "Terminal",
+    "bindings": {
+      "alt-c": ["terminal::SendText", {"text": "\u0003"}],
+      "alt-r": ["terminal::SendText", {"text": "\u0012"}],
+      "alt-d": ["terminal::SendText", {"text": "\u0004"}],
+      "home": "terminal::ScrollToTop",
+      "end": "terminal::ScrollToBottom"
+    }
+  },
+  {
+    "bindings": {
+      "alt-3": "workspace::ToggleBottomDock",
+      "ctrl-shift-]": "workspace::NewCommandPalette",
+      "f2": "workspace::Rename",
+      "cmd-n": "workspace::NewFile",
+      "escape": "workspace::ActivatePane",
+      "alt-m": "bookmarks::Toggle",
+      "alt-b": "bookmarks::List",
+      "alt-f3": "workspace::ReopenClosedItem",
+      "alt-s": "workspace::FindInProject",
+      "alt-p": "workspace::OpenRecent",
+      "alt-x": "file_finder::RevealActiveFile",
+      "alt-2": "file_finder::Toggle",
+      "ctrl-shift-h": ["workspace::ActivatePaneInDirection", "Left"],
+      "ctrl-shift-l": ["workspace::ActivatePaneInDirection", "Right"],
+      "ctrl-shift-k": ["workspace::ActivatePaneInDirection", "Up"],
+      "alt-/": "workspace::OpenKeymap",
+      "cmd-,": "workspace::OpenSettings"
+    }
+  }
+]
